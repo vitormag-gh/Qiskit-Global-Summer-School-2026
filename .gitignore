@@ -1,0 +1,10 @@
+.env
+Autres/
+IBM_notebooks/
+apikey.json
+Env_create_env.py
+Env_test_qiskit_account.py
+Env_save_qiskit_account.py
+Env_test_IBM.py
+IBM_backends.py
+Hello_world.py
